@@ -1,0 +1,9 @@
+# Local user data & exports
+snapshots/
+config.json
+account_notes.json
+ignore_list.txt
+deactivated_accounts.txt
+*.zip
+__pycache__/
+*.pyc
